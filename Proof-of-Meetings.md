@@ -1,0 +1,8 @@
+## Sprint 1
+
+## Daily Scrum
+[Scrum Meetings.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/6968432/Scrum.Meetings.pdf)
+
+## Sprint Planning Meeting
+
+[18_August_Sprint Planning Meeting.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7085654/18_August_Sprint.Planning.Meeting.pdf)
