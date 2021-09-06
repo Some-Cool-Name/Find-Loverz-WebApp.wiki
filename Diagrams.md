@@ -25,3 +25,11 @@ These diagrams show us how the process followed by our system to complete a cert
 ![Copy of Process Flow Diagram](https://user-images.githubusercontent.com/65238369/132202941-5fd935e6-f1d0-4dfa-8ede-15f37c89697f.png)
 
 
+## Sequence Diagram 
+A sequence diagram describes how, and in what order a group of objects works together. 
+![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/sequence%20diagram.png)
+
+## Development View ( Component Diagram)
+![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
+
+
