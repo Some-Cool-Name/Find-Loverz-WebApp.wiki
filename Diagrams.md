@@ -16,5 +16,5 @@ This shows the physical parts involved in our application.
 ## Logical View - (State Diagram)
 Describes the different types of states in which the app can be in.
 
-![State Diagram(1)](https://user-images.githubusercontent.com/65238369/122258812-c5fb4e80-ced1-11eb-921e-4254462cd29c.png)
+![Copy of State Diagram](https://user-images.githubusercontent.com/65238369/132183271-7031e497-1665-40fd-9f18-c9e5030d236c.png)
 
