@@ -30,6 +30,6 @@ A sequence diagram describes how, and in what order a group of objects works tog
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/sequence%20diagram.png)
 
 ## Development View ( Component Diagram)
-![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
+![Component Diagram](https://user-images.githubusercontent.com/65238369/132206044-c30f488b-f26f-4a97-9aff-c348b90fd114.png)
 
 
