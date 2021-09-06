@@ -17,6 +17,10 @@ This shows the physical parts involved in our application.
 Describes the different types of states in which the app can be in.
 
 
+## Process View ( Activity Diagram )
+
+These diagrams show us how the process followed by our system to complete a certain user story eg (login).
+
 ![Copy of Process Flow Diagram](https://user-images.githubusercontent.com/65238369/132202941-5fd935e6-f1d0-4dfa-8ede-15f37c89697f.png)
-![Copy of State Diagram](https://user-images.githubusercontent.com/65238369/132183271-7031e497-1665-40fd-9f18-c9e5030d236c.png)
+
 
