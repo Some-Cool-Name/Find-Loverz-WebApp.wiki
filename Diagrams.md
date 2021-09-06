@@ -10,4 +10,4 @@ Describes a list of actions or event steps that describe the interaction between
 
 This shows the physical parts involved in our application.
 
-![Deployement Diagram](https://user-images.githubusercontent.com/65238369/119253840-5d130600-bbb3-11eb-8d20-ed2ef1806000.png)
+![Deployment diagram](https://user-images.githubusercontent.com/65238369/132177181-5ac67090-ba2c-4f61-945e-68409011dc13.png)
