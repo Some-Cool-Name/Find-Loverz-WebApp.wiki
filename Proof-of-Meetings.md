@@ -1,7 +1,7 @@
 ## Sprint 1
 
 ## Daily Scrum
-[Scrum Meetings.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/6968432/Scrum.Meetings.pdf)
+[Scrum Meetings.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7121457/Scrum.Meetings.pdf)
 
 ## Sprint Planning Meeting
 
