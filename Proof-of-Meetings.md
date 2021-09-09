@@ -17,3 +17,4 @@
 [Sprint 2 Sprint Planning.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7136964/Sprint.2.Sprint.Planning.pdf)
 
 ## Sprint Retrospective
+[SprintRetrospectiveSprint2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7139215/SprintRetrospectiveSprint2.pdf)
