@@ -12,6 +12,7 @@
 ## Sprint 2
 
 ## Daily Scrum
+[Sprint2DailyScrum.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7150402/Sprint2DailyScrum.pdf)
 
 ## Sprint Planning Meeting
 [Sprint 2 Sprint Planning.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7136964/Sprint.2.Sprint.Planning.pdf)
