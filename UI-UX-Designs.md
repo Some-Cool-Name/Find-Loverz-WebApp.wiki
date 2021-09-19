@@ -7,5 +7,6 @@ Welcome to the Find-Loverz-WebApp wiki!
 # Feed designs
 ![Feed page](https://user-images.githubusercontent.com/76457753/133086054-837d07b8-d169-4bff-9b71-8c295e117a3f.png)
 ![Feed page – 1](https://user-images.githubusercontent.com/76457753/133089104-2643b520-35d0-4905-bf3c-1ad7e43f17b5.png)
+![Profile](https://user-images.githubusercontent.com/76457753/133945165-8b66f4de-babf-49ac-aae4-10d9cf01e3bb.png)
 
 
