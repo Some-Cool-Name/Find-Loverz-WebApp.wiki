@@ -25,3 +25,16 @@
 
 ## Sprint Retrospective
 [Sprint Retrospective Meeting.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7243920/Sprint.Retrospective.Meeting.pdf)
+
+## Sprint 3
+
+## Scrum Meetings
+[ScrumMeetings3.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7246644/ScrumMeetings3.pdf)
+
+## Sprint Planning Meeting
+
+## Backlog Refinement Meeting
+
+## Sprint Review Meeting
+
+## Sprint Retrospective Meeting
