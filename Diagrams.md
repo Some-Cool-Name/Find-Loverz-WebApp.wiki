@@ -10,7 +10,7 @@ Describes a list of actions or event steps that describe the interaction between
 
 This shows the physical parts involved in our application.
 
-![Deployment diagram(1)](https://user-images.githubusercontent.com/65238369/132202148-f9eb2521-62f5-44c6-b2de-fe99a3f22ffe.png)
+![Deployment diagram drawio](https://user-images.githubusercontent.com/65238369/135070756-ccbe2ee1-6509-4b2f-beff-1885646059ae.png)
 
 
 ## Logical View - (State Diagram)
