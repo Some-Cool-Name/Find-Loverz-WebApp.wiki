@@ -3,7 +3,7 @@ Contains the view diagrams
 ## Use Case Diagram
 
 Describes a list of actions or event steps that describe the interaction between the role and a system to achieve a goal.
-![Copy of Use Case Diagram](https://user-images.githubusercontent.com/65238369/132169439-1edbcd2f-a382-4374-84f0-250d922d8801.png)
+![Use Case Diagram drawio](https://user-images.githubusercontent.com/65238369/135069692-273d9bd7-3b21-49d6-b585-c09039c1741a.png)
 
 
 ## Physical View ( Deployment Diagrams)
