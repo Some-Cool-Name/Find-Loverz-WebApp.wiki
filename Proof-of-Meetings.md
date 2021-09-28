@@ -17,8 +17,11 @@
 ## Sprint Planning Meeting
 [Sprint 2 Sprint Planning.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7136964/Sprint.2.Sprint.Planning.pdf)
 
-## Sprint Retrospective
+## Backlog Refinement
 [SprintRetrospectiveSprint2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7139215/SprintRetrospectiveSprint2.pdf)
 
 ## Sprint Review 
 [SprintReview2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7243508/SprintReview2.pdf)
+
+## Sprint Retrospective
+[Sprint Retrospective Meeting.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7243920/Sprint.Retrospective.Meeting.pdf)
