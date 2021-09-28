@@ -18,7 +18,7 @@
 [Sprint 2 Sprint Planning.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7136964/Sprint.2.Sprint.Planning.pdf)
 
 ## Backlog Refinement
-[SprintRetrospectiveSprint2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7139215/SprintRetrospectiveSprint2.pdf)
+[BacklogRefinement2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7243944/BacklogRefinement2.pdf)
 
 ## Sprint Review 
 [SprintReview2.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7243508/SprintReview2.pdf)
