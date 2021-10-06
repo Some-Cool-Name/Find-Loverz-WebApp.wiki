@@ -1,6 +1,7 @@
 Welcome to the Find-Loverz-WebApp wiki!
 
 # Web designs
+# Sprint 1
 ##updated designs
 ![Web 1920 – 1](https://user-images.githubusercontent.com/81512981/130837826-fe0aea3d-77a4-4bfb-87bb-5013fcedb09f.png)
 ![Web 1920 – 1](https://user-images.githubusercontent.com/81512981/130837841-84cf4c7e-b414-45d1-a8fd-70a06815c31e.png)
@@ -20,7 +21,7 @@ Welcome to the Find-Loverz-WebApp wiki!
 ##Edit Profile
 ![Edit Profile](https://user-images.githubusercontent.com/76457753/136201364-8087dc1f-fc62-45a4-95d7-0fc18cc32d38.png)
 ##Chat page
-![chats](https://user-images.githubusercontent.com/76457753/136198383-98e72d65-fa71-44c4-917b-142634cd78ed.png)
+![chats](https://user-images.githubusercontent.com/76457753/136204248-be1cdc3b-02f1-4ce6-ba0b-805869f4aabb.png)
 
 
 
