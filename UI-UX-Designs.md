@@ -5,9 +5,22 @@ Welcome to the Find-Loverz-WebApp wiki!
 ![Web 1920 – 1](https://user-images.githubusercontent.com/81512981/130837826-fe0aea3d-77a4-4bfb-87bb-5013fcedb09f.png)
 ![Web 1920 – 1](https://user-images.githubusercontent.com/81512981/130837841-84cf4c7e-b414-45d1-a8fd-70a06815c31e.png)
 
-# Feed designs
+# Sprint 2
+## Feed designs
 ![Feed page](https://user-images.githubusercontent.com/76457753/133945375-3574ad35-7cf4-4abf-aea4-aff79d194134.png)
 ![Feed page – 1](https://user-images.githubusercontent.com/76457753/133089104-2643b520-35d0-4905-bf3c-1ad7e43f17b5.png)
 ![Profile](https://user-images.githubusercontent.com/76457753/133945386-77d04b9d-0ba7-4473-8d73-477f303e91dc.png)
+
+# Sprint 3
+## Updated Feed designs
+![feed](https://user-images.githubusercontent.com/76457753/136198348-5dfea417-04f4-4579-ba75-e4a5956f34d3.png)
+![feed 2](https://user-images.githubusercontent.com/76457753/136198363-446b5de8-a994-455a-81be-506c78b1a553.png)
+![feed 3](https://user-images.githubusercontent.com/76457753/136198371-4c2744c7-30d2-4bae-abf7-0707ca64f821.png)
+
+##Edit Profile
+![Edit Profile](https://user-images.githubusercontent.com/76457753/136198379-058f51e7-63a8-48ec-a5d9-b5af2149e7e6.png)
+##Chat page
+![chats](https://user-images.githubusercontent.com/76457753/136198383-98e72d65-fa71-44c4-917b-142634cd78ed.png)
+
 
 
