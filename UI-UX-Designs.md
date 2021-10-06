@@ -18,7 +18,7 @@ Welcome to the Find-Loverz-WebApp wiki!
 ![feed 3](https://user-images.githubusercontent.com/76457753/136198371-4c2744c7-30d2-4bae-abf7-0707ca64f821.png)
 
 ##Edit Profile
-![Edit Profile](https://user-images.githubusercontent.com/76457753/136198379-058f51e7-63a8-48ec-a5d9-b5af2149e7e6.png)
+![Edit Profile](https://user-images.githubusercontent.com/76457753/136201364-8087dc1f-fc62-45a4-95d7-0fc18cc32d38.png)
 ##Chat page
 ![chats](https://user-images.githubusercontent.com/76457753/136198383-98e72d65-fa71-44c4-917b-142634cd78ed.png)
 
