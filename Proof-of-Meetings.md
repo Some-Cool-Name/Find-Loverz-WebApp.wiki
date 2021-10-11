@@ -29,7 +29,7 @@
 ## Sprint 3
 
 ## Scrum Meetings
-[ScrumMeetings3.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7246644/ScrumMeetings3.pdf)
+[ScrumMeetings3(1).pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7321158/ScrumMeetings3.1.pdf)
 
 ## Sprint Planning Meeting
 
