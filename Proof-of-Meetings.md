@@ -32,7 +32,7 @@
 [ScrumMeetings3(1).pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7321158/ScrumMeetings3.1.pdf)
 
 ## Sprint Planning Meeting
-[Sprint3Planning Meeting.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7329155/Sprint3Planning.Meeting.pdf)
+[Sprint3Planning Meeting(1).pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7329317/Sprint3Planning.Meeting.1.pdf)
 
 ## Backlog Refinement Meeting
 [BacklogRefinement3.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7329273/BacklogRefinement3.pdf)
