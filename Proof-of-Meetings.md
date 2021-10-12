@@ -35,6 +35,7 @@
 [Sprint3Planning Meeting.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7329155/Sprint3Planning.Meeting.pdf)
 
 ## Backlog Refinement Meeting
+[BacklogRefinement3.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7329273/BacklogRefinement3.pdf)
 
 ## Sprint Review Meeting
 
