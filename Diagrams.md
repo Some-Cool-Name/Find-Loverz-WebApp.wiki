@@ -22,7 +22,7 @@ Describes the different types of states in which the app can be in.
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login).
 
-![Process Flow Diagram drawio](https://user-images.githubusercontent.com/65238369/135072464-75964b95-f365-4f33-a05f-72a82e15d4f7.png)
+![Process Flow Diagram drawio(1)](https://user-images.githubusercontent.com/65238369/136939593-0040c8da-bcbe-452c-8941-f17972de7f56.png)
 
 
 ## Sequence Diagram 
