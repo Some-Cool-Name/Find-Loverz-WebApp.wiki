@@ -23,5 +23,8 @@ Welcome to the Find-Loverz-WebApp wiki!
 ##Chat page
 ![chats](https://user-images.githubusercontent.com/76457753/136204248-be1cdc3b-02f1-4ce6-ba0b-805869f4aabb.png)
 
-
+# Sprint 4
+## Updated login and registration designs
+![registration](https://user-images.githubusercontent.com/81512981/137636676-500def31-d0c0-4093-954d-d972c2d69822.png)
+![login](https://user-images.githubusercontent.com/81512981/137636677-16be733d-738d-44ca-8a49-909173b17c7e.png)
 
