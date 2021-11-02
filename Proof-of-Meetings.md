@@ -46,6 +46,7 @@
 ## Sprint 4
 
 ## Scrum Meetings
+[Daily Scrum 4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7460703/Daily.Scrum.4.pdf)
 
 ## Sprint Planning Meeting
 [Sprint Planning Meeting4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7458722/Sprint.Planning.Meeting4.pdf)
