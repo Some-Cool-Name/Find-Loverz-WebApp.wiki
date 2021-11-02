@@ -15,7 +15,7 @@ This shows the physical parts involved in our application.
 
 ## Logical View - (State Diagram)
 Describes the different types of states in which the app can be in.
-![Use Case Diagram_state drawio](https://user-images.githubusercontent.com/65238369/136939097-4b21d84d-450b-4194-be67-da0bb47c7686.png)
+![Use Case Diagram drawio(3)](https://user-images.githubusercontent.com/65238369/139791239-5d4ec003-fe19-4452-9e0c-734bf91e5f66.png)
 
 
 ## Process View ( Activity Diagram )
