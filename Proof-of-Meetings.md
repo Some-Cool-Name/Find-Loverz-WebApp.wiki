@@ -46,7 +46,15 @@
 ## Sprint 4
 
 ## Scrum Meetings
+
 ## Sprint Planning Meeting
+[Sprint Planning Meeting4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7458722/Sprint.Planning.Meeting4.pdf)
+
 ## Backlog Refinement Meeting
+[Backlog Refinement4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7458725/Backlog.Refinement4.pdf)
+
 ## Sprint Review Meeting
+[Sprint Review Meeting4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7458721/Sprint.Review.Meeting4.pdf)
+
 ## Sprint Retrospective Meeting
+[Sprint Retrospective 4.pdf](https://github.com/Some-Cool-Name/Find-Loverz-WebApp/files/7458726/Sprint.Retrospective.4.pdf)
